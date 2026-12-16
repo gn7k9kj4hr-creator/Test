@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:35:28.695678+00:00",
+  "generated_at": "2026-12-16T07:06:14.408391+00:00",
   "mode": "PAPER_ONLY",
   "paper_budget": 20.0,
   "data_source": "Direct Yahoo Finance chart endpoint (keyless HTTP)",
@@ -49,9 +49,9 @@
       "volume_vs_20d": 1.02,
       "trend": "BULLISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "PLUG",
@@ -68,9 +68,9 @@
       "volume_vs_20d": 0.72,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "OPEN",
@@ -87,9 +87,9 @@
       "volume_vs_20d": 1.77,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "CLOV",
@@ -106,9 +106,9 @@
       "volume_vs_20d": 0.66,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "NOK",
@@ -125,9 +125,9 @@
       "volume_vs_20d": 0.74,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "BB",
@@ -144,9 +144,9 @@
       "volume_vs_20d": 1.01,
       "trend": "BULLISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "MARA",
@@ -163,9 +163,9 @@
       "volume_vs_20d": 1.05,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "RIOT",
@@ -182,9 +182,9 @@
       "volume_vs_20d": 0.72,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "DNA",
@@ -198,12 +198,12 @@
       "return_20d_pct": -33.4,
       "return_60d_pct": -18.78,
       "volatility_pct": 83.06,
-      "volume_vs_20d": 0.77,
+      "volume_vs_20d": 0.78,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "JOBY",
@@ -220,9 +220,9 @@
       "volume_vs_20d": 1.13,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "BBAI",
@@ -239,9 +239,9 @@
       "volume_vs_20d": 1.13,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "SIRI",
@@ -258,9 +258,9 @@
       "volume_vs_20d": 0.97,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "GPRO",
@@ -277,9 +277,9 @@
       "volume_vs_20d": 0.59,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "LCID",
@@ -296,9 +296,9 @@
       "volume_vs_20d": 0.87,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "SOFI",
@@ -315,9 +315,9 @@
       "volume_vs_20d": 1.09,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "F",
@@ -334,9 +334,9 @@
       "volume_vs_20d": 0.87,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "INTC",
@@ -350,12 +350,12 @@
       "return_20d_pct": -13.07,
       "return_60d_pct": -52.25,
       "volatility_pct": 98.06,
-      "volume_vs_20d": 0.81,
+      "volume_vs_20d": 0.82,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "AMD",
@@ -372,9 +372,9 @@
       "volume_vs_20d": 0.64,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "PLTR",
@@ -388,12 +388,12 @@
       "return_20d_pct": 4.7,
       "return_60d_pct": -0.99,
       "volatility_pct": 66.36,
-      "volume_vs_20d": 0.83,
+      "volume_vs_20d": 0.84,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "HOOD",
@@ -410,9 +410,9 @@
       "volume_vs_20d": 0.65,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "RIVN",
@@ -429,9 +429,9 @@
       "volume_vs_20d": 1.2,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "IONQ",
@@ -448,9 +448,9 @@
       "volume_vs_20d": 0.64,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "RKLB",
@@ -467,9 +467,9 @@
       "volume_vs_20d": 1.1,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "HIMS",
@@ -483,12 +483,12 @@
       "return_20d_pct": -38.93,
       "return_60d_pct": -56.95,
       "volatility_pct": 54.54,
-      "volume_vs_20d": 2.01,
+      "volume_vs_20d": 2.02,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "NU",
@@ -505,9 +505,9 @@
       "volume_vs_20d": 0.74,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "T",
@@ -524,9 +524,9 @@
       "volume_vs_20d": 1.05,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "SNAP",
@@ -543,9 +543,9 @@
       "volume_vs_20d": 0.72,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     }
   ],
   "candidates": [
@@ -564,9 +564,9 @@
       "volume_vs_20d": 1.01,
       "trend": "BULLISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "SNDL",
@@ -583,9 +583,9 @@
       "volume_vs_20d": 1.02,
       "trend": "BULLISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "T",
@@ -602,9 +602,9 @@
       "volume_vs_20d": 1.05,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "SNAP",
@@ -621,9 +621,9 @@
       "volume_vs_20d": 0.72,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "PLTR",
@@ -637,12 +637,12 @@
       "return_20d_pct": 4.7,
       "return_60d_pct": -0.99,
       "volatility_pct": 66.36,
-      "volume_vs_20d": 0.83,
+      "volume_vs_20d": 0.84,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "SIRI",
@@ -659,9 +659,9 @@
       "volume_vs_20d": 0.97,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "RIVN",
@@ -678,9 +678,9 @@
       "volume_vs_20d": 1.2,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "RKLB",
@@ -697,9 +697,9 @@
       "volume_vs_20d": 1.1,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "NU",
@@ -716,9 +716,9 @@
       "volume_vs_20d": 0.74,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "LCID",
@@ -735,9 +735,9 @@
       "volume_vs_20d": 0.87,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "RIOT",
@@ -754,9 +754,9 @@
       "volume_vs_20d": 0.72,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "IONQ",
@@ -773,9 +773,9 @@
       "volume_vs_20d": 0.64,
       "trend": "MIXED",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "JOBY",
@@ -792,9 +792,9 @@
       "volume_vs_20d": 1.13,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "SOFI",
@@ -811,9 +811,9 @@
       "volume_vs_20d": 1.09,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     },
     {
       "symbol": "HIMS",
@@ -827,12 +827,12 @@
       "return_20d_pct": -38.93,
       "return_60d_pct": -56.95,
       "volatility_pct": 54.54,
-      "volume_vs_20d": 2.01,
+      "volume_vs_20d": 2.02,
       "trend": "BEARISH",
       "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-      "history_start": "2026-06-15",
+      "history_start": "2026-06-16",
       "history_end": "2026-12-14",
-      "bars": 127
+      "bars": 126
     }
   ],
   "consensus": [
@@ -917,9 +917,9 @@
         "volume_vs_20d": 1.01,
         "trend": "BULLISH",
         "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-        "history_start": "2026-06-15",
+        "history_start": "2026-06-16",
         "history_end": "2026-12-14",
-        "bars": 127
+        "bars": 126
       },
       "analysts": {
         "Analyst A": "PASS",
@@ -948,12 +948,12 @@
         "return_20d_pct": -38.93,
         "return_60d_pct": -56.95,
         "volatility_pct": 54.54,
-        "volume_vs_20d": 2.01,
+        "volume_vs_20d": 2.02,
         "trend": "BEARISH",
         "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-        "history_start": "2026-06-15",
+        "history_start": "2026-06-16",
         "history_end": "2026-12-14",
-        "bars": 127
+        "bars": 126
       },
       "analysts": {
         "Analyst A": "REVIEW",
@@ -985,9 +985,9 @@
         "volume_vs_20d": 1.01,
         "trend": "BULLISH",
         "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-        "history_start": "2026-06-15",
+        "history_start": "2026-06-16",
         "history_end": "2026-12-14",
-        "bars": 127
+        "bars": 126
       },
       "analysts": {
         "Analyst A": "PASS",
@@ -1019,9 +1019,9 @@
         "volume_vs_20d": 1.01,
         "trend": "BULLISH",
         "robinhood_fractional_status": "VERIFY IN ROBINHOOD APP",
-        "history_start": "2026-06-15",
+        "history_start": "2026-06-16",
         "history_end": "2026-12-14",
-        "bars": 127
+        "bars": 126
       },
       "analysts": {
         "Analyst A": "PASS",
